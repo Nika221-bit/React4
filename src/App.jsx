@@ -7,8 +7,10 @@ function App() {
       <Student name="gio" age={35} isStudent={false} />
       <Student name="patrick" age={25} isStudent={false} />
       <Student name="David" age={22} isStudent={true} />
+      <Student name="beso" age={45} isStudent={false} />
     </>
   );
 }
+
 
 export default App;
