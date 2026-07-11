@@ -10,6 +10,7 @@ function App() {
       <Student name="beso" age={45} isStudent={false} />
       <Student name="jacob" age={55} isStudent={false} />
     </>
+    
   );
 }
 
