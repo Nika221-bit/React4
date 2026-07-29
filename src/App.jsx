@@ -8,6 +8,7 @@ function App() {
       <Student name="patrick" age={25} isStudent={true} />
       <Student name="David" age={22} isStudent={true} />
       <Student name="beso" age={45} isStudent={true} />
+      
     </>
   );
 }
